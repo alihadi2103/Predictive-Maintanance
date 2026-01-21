@@ -12,11 +12,9 @@ This can be deployed in an Industrial Internet of Things (IIoT) System , where t
 
 The data was taken from Kaggle site : https://www.kaggle.com/datasets/shivamb/machine-predictive-maintenance-classification .
 
-A copy of the dataset has been uploaded on this repository just in case the kaggle one gets changed : https://github.com/ayush-agarwal-0502/Machine-Predictive-Maintainence-Anomaly-Detection/blob/main/predictive_maintenance.csv .
+A copy of the dataset has been uploaded on this repository just in case the kaggle one gets changed .
 
-## The Code :
 
-The code is availaible at : https://github.com/ayush-agarwal-0502/Machine-Predictive-Maintainence-Anomaly-Detection/blob/main/anomaly_detector_ML_project.ipynb (in this repository itself ) .
 
 ## Aim : 
 
